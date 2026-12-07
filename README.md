@@ -48,11 +48,11 @@ This is a frontend implementation. It has no accounts, backend or external API r
 
 ## GitHub Pages
 
-`npm run build:pages` builds for the project URL `/t007/` and creates real HTML
+`npm run build:pages` builds for the project URL `/flyshare/` and creates real HTML
 entry points for each route so direct links and refreshes work on GitHub Pages.
 This command also refreshes the compiled site at the repository root so Pages can serve `main` directly. The contents of `dist` can also be published at the root of the `gh-pages` branch. In repository
 Settings → Pages, the publishing source must be **Deploy from a branch**,
 branch **main** or **gh-pages**, folder **/ (root)**. Both branches include the compiled site.
 
 Expected project URL, once Pages is enabled and deployment completes:
-`https://ejaubashi.github.io/t007/`.
+`https://ejaubashi.github.io/flyshare/`.

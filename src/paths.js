@@ -1,4 +1,4 @@
-// Vite supplies '/' locally and '/t007/' for the GitHub Pages build.
+// Vite supplies '/' locally and '/flyshare/' for the GitHub Pages build.
 export const basePath = import.meta.env.BASE_URL;
 export const siteUrl = path => basePath + path.replace(/^\//, '');
 export const imageUrl = name => siteUrl('/images/' + name);
